@@ -10,6 +10,7 @@ Không cần chép lại quy tắc chung vào từng tài liệu stage.
 | [AGENTS.md gốc](../AGENTS.md) | Mục tiêu, quy tắc bắt buộc, định tuyến và bàn giao |
 | [project-status.md](project-status.md) | Trạng thái thực tế, đầu ra và quyết định đã chốt |
 | [T01](tasks/T01-research-definition.md) | Nhiệm vụ đầu; danh sách đủ T01–T12 ở bảng trạng thái |
+| [T13](tasks/T13-dashboard-docker.md) | Mở rộng Gradio/Docker do người dùng giao sau T12; không thay kết quả nghiên cứu |
 | [Bàn giao](handoffs/README.md) | Mẫu log mỗi phiên và tiếp nhận sau gián đoạn |
 | [API](api-access.md) | Cấu hình tùy chọn và cách yêu cầu quyền truy cập |
 | [01 — Phân tích vấn đề](stages/01-problem-definition.md) | Câu hỏi và định nghĩa chỉ tiêu |

@@ -5,6 +5,7 @@
 
 # Local Python/Jupyter artifacts.
 .venv/
+.venv-ui/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/

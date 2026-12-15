@@ -8,7 +8,14 @@ Dự án Python phục vụ báo cáo tiếng Việt về Blockchain và tài s�
 [notebook đã thực thi](notebooks/blockchain-analysis.ipynb) hoặc mở bản HTML
 `outputs/blockchain-analysis.html` tại máy. Bộ hình C01–C08 trong `outputs/figures/`.
 
-## Cấu trúc
+## Dashboard Gradio
+
+Chạy `docker compose up --build -d` rồi mở <http://localhost:7860>.
+Dashboard có bộ lọc năm/mạng, biểu đồ tương tác C02/C03/C05/C06, bảng bằng chứng C01/C04/C07/C08,
+báo cáo và tải CSV. Dữ liệu đọc qua volume chỉ đọc, không nằm trong image.
+Xem [hướng dẫn Python, Docker và push Docker Hub](reports/dashboard-guide.md).
+
+## Thư mục
 
 - `src/`: thu thập, trích bằng chứng, làm sạch và kiểm tra.
 - `data/processed/`: bảng sạch, danh mục nguồn và cờ kiểm tra.

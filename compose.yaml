@@ -1,0 +1,26 @@
+services:
+  dashboard:
+    build: .
+    image: blockchain-dashboard:local
+    ports:
+      - "127.0.0.1:7860:7860"
+    volumes:
+      - type: bind
+        source: ./data/processed
+        target: /dataset/data/processed
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./reports
+        target: /dataset/reports
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./outputs/figures
+        target: /dataset/outputs/figures
+        read_only: true
+        bind:
+          create_host_path: false
+    restart: unless-stopped

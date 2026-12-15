@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements-ui.txt
+!src/
+!src/dashboard.py
+!src/dashboard_data.py
+!src/dashboard_charts.py

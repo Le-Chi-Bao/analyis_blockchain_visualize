@@ -1,5 +1,8 @@
 # Tái tạo môi trường và dữ liệu
 
+Giao diện Gradio và Docker dùng môi trường riêng; xem [hướng dẫn dashboard](dashboard-guide.md).
+Chạy UI chỉ đọc snapshot đã có, không thực thi lại pipeline dưới đây.
+
 Thứ tự nghiệp vụ: 01 → 05 → 02 → 03 → 04 → 06 → 07. Chạy PowerShell từ gốc dự án.
 Python hệ thống được kiểm tra: 3.12.5. Mọi gói cài trong `.venv`, không đổi ExecutionPolicy.
 

@@ -2,13 +2,17 @@
 
 ## Tiếp tục từ đây
 
-- Nhiệm vụ tiếp theo: không còn T01–T12; xem báo cáo và log T12 để sử dụng/bổ sung bằng chứng.
-- Nhiệm vụ đang làm: không có; hoàn thành phạm vi ba stage 04, 06, 07.
-- Bàn giao mới nhất: [T12](handoffs/T12-20261215-082814.md).
+- Nhiệm vụ tiếp theo: không có nhiệm vụ được giao còn mở; người dùng tự push image Docker Hub theo hướng dẫn.
+- Nhiệm vụ đang làm: không có; T01–T12 và mở rộng T13 hoàn thành.
+- Bàn giao mới nhất: [T13](handoffs/T13-20261215-091114.md).
 - Vướng mắc hiện tại: không có lỗi chạy còn mở; các khoảng thiếu N02, dự án và khảo sát là giới hạn được ghi trong báo cáo, không phải giá trị 0.
-- Bước đầu tiên: đọc [báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb), [kiểm tra cuối](../reports/final-validation.md) và [cách chạy](../reports/reproduction.md).
+- Bước đầu tiên: mở dashboard tại localhost:7860; đọc [hướng dẫn Gradio/Docker/Hub](../reports/dashboard-guide.md) và [nghiệm thu T13](../reports/dashboard-validation.md). Kết quả nghiên cứu tại [báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb).
 
 ## Hiện trạng
+
+T13 bổ sung dashboard Gradio tiếng Việt tương tác C01–C08, bảng/CSV/báo cáo/nguồn;
+image `blockchain-dashboard:local` build và chạy healthy trên Linux amd64, đọc volume chỉ đọc.
+17 bài pytest, trình duyệt Edge và kiểm tra vòng đời container đạt. Người dùng tự push Docker Hub.
 
 T01–T12 và cả bảy stage đã hoàn thành theo tiêu chí; phiên tiếp tục hoàn thành 04, 06, 07.
 Đã có môi trường Python, 41 bản raw có hash, năm CSV sạch, bảy CSV phân tích, tám PNG C01–C08, notebook thực thi và báo cáo tiếng Việt. T12 tái tạo offline đạt; raw và kết quả phân tích/hình không đổi.
@@ -30,6 +34,7 @@ Ngày khởi tạo tài liệu: 15/12/2026. Đây không phải ngày chốt d�
 | [T10](tasks/T10-figures.md) | 07 | T09 | Hoàn thành | Codex | [Rà hình](../reports/figure-review.md), [bảng bằng chứng](../reports/evidence-tables.md); tám PNG 220 dpi | [Log T10](handoffs/T10-20261215-081704.md) |
 | [T11](tasks/T11-notebook-report.md) | 07 | T10 | Hoàn thành | Codex | [Báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb); chín ô mã không lỗi, hash báo cáo đã sửa | [Log T11](handoffs/T11-20261215-082558.md) |
 | [T12](tasks/T12-final-validation.md) | 07 | T11 | Hoàn thành | Codex | [Kiểm tra cuối](../reports/final-validation.md); pipeline offline và đối chiếu đầu ra đạt | [Log T12](handoffs/T12-20261215-082814.md) |
+| [T13](tasks/T13-dashboard-docker.md) | Mở rộng 05/07 | T12 | Hoàn thành | Codex | [Dashboard](../src/dashboard.py), [Docker](../Dockerfile), [hướng dẫn](../reports/dashboard-guide.md), [nghiệm thu](../reports/dashboard-validation.md); 17 test, browser và container đạt | [Log T13](handoffs/T13-20261215-091114.md) |
 
 Phụ thuộc xuyên chuỗi được kế thừa; T03 nhận định nghĩa T01 qua T02.
 Thực hiện tuần tự mặc định; chỉ chuyển việc độc lập khi có lý do ghi trong log.
@@ -38,6 +43,9 @@ Thực hiện tuần tự mặc định; chỉ chuyển việc độc lập khi 
 
 Stage dẫn xuất từ nhiệm vụ: 01 = T01; 02 = T03–T06; 03 = T07;
 04 = T08; 05 = T02; 06 = T09; 07 = T10–T12.
+
+T13 là phần mở rộng sau nghiên cứu, bổ sung công cụ và trình bày tương tác của 05/07;
+không thay định nghĩa hoàn thành hoặc đầu ra chính thức của T01–T12.
 
 | Stage | Trạng thái | Phụ trách | Đầu ra đã có | Kiểm tra đã thực hiện | Vướng mắc / bước tiếp theo |
 |---|---|---|---|---|---|
@@ -71,6 +79,10 @@ Stage dẫn xuất từ nhiệm vụ: 01 = T01; 02 = T03–T06; 03 = T07;
 | D16 | Yêu cầu tiếp tục ba stage từ trạng thái hiện tại: 04, 06, 07 (T08–T12); kiểm tra và bàn giao cuối | Phạm vi phiên tiếp tục 15/12/2026 |
 | D17 | C01/C04/C07/C08 dùng bảng bằng chứng; C02 tách mẫu; C03 chung thang; C05 giữ khoảng thiếu | T08–T12 |
 | D18 | Tổng lưu lượng chỉ công bố khi đủ ngày, giữ observed_total; TVL đúng mốc; dự án 2022 YTD cộng hai nhóm cùng báo cáo có đánh dấu | T09–T12 |
+| D19 | Người dùng mở rộng sau T12: triển khai dashboard Gradio và image Docker | T13; bổ sung 05/07 |
+| D20 | Đọc snapshot qua volume chỉ đọc; image chỉ chứa mã/thư viện; restart để nạp bản mới | T13, vận hành |
+| D21 | Gradio/Plotly tương tác giữ ngữ nghĩa C01–C08, nguồn, NaN, mẫu riêng và tỷ trọng đủ bốn mạng | T13 |
+| D22 | Build/kiểm tra image local Linux amd64; người dùng tự login/tag/push Docker Hub | T13, bàn giao |
 
 ## Nhật ký bàn giao
 
@@ -100,3 +112,4 @@ Quy cách ở [mẫu bàn giao](handoffs/README.md); không ghi dữ liệu dự
 - [T11 — Đính chính hash báo cáo theo byte thực](handoffs/T11-20261215-082558.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
 
 - [T12 — Kiểm tra tái tạo cuối — hoàn thành bảy stage](handoffs/T12-20261215-082814.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+- [T13 — Dashboard Gradio và Docker](handoffs/T13-20261215-091114.md): hoàn thành phần mở rộng; container healthy, chưa push Docker Hub.

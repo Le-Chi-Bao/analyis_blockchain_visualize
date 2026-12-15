@@ -29,6 +29,8 @@ Phạm vi Python và sản phẩm trong hướng dẫn gốc; kiểm tra môi tr
   có thể gọi trực tiếp `.venv/Scripts/python.exe`.
 - Kiểm tra font hỗ trợ tiếng Việt và lưu hình PNG rõ chữ.
 - Không xây API, web app, dashboard hoặc workbook Excel ngoài phạm vi đã chốt.
+  Mở rộng được người dùng giao ở [T13](../tasks/T13-dashboard-docker.md): dashboard Gradio,
+  bộ phụ thuộc UI riêng và image Docker đọc dữ liệu qua volume; không thay môi trường nghiên cứu.
 
 ## Đầu ra
 

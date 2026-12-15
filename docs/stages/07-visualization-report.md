@@ -53,5 +53,9 @@ Tạo notebook, hình và báo cáo tiếng Việt có bằng chứng, tái tạ
 
 ## Bàn giao
 
+Phần trình bày tương tác mở rộng tại [T13](../tasks/T13-dashboard-docker.md), dùng lại
+C01–C08 và CSV đã đối soát; [hướng dẫn dashboard](../../reports/dashboard-guide.md).
+Kết quả notebook/hình/báo cáo chính thức của T10–T12 giữ nguyên.
+
 Cập nhật dòng 07 với notebook, báo cáo, thư mục hình, lệnh kiểm tra và hạn chế còn lại.
 Không tự thay trạng thái các stage khác; báo rõ phần nghiên cứu nào còn thiếu bằng chứng.
