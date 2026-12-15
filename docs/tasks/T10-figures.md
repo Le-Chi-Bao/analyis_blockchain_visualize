@@ -12,11 +12,11 @@ Phụ thuộc: T09 hoàn thành.
 
 ## Checklist
 
-- [ ] Tạo `src/visualize.py`, hình PNG mã Cxx trong `outputs/figures/`.
-- [ ] Màu/font/đơn vị nhất quán; hiện nguồn, kỳ, phạm vi và giới hạn.
-- [ ] Thiếu dữ liệu dùng bảng bằng chứng theo thiết kế, không hình rỗng hoặc số giả.
-- [ ] Mở từng hình kiểm tra chữ Việt, nhãn, chú giải, khoảng thiếu và độ phân giải.
-- [ ] Ghi `reports/figure-review.md`: hình đã có, kiểm tra và bảng cần đưa vào báo cáo.
+- [x] Tạo `src/visualize.py`, hình PNG mã Cxx trong `outputs/figures/`.
+- [x] Màu/font/đơn vị nhất quán; hiện nguồn, kỳ, phạm vi và giới hạn.
+- [x] Thiếu dữ liệu dùng bảng bằng chứng theo thiết kế, không hình rỗng hoặc số giả.
+- [x] Mở từng hình kiểm tra chữ Việt, nhãn, chú giải, khoảng thiếu và độ phân giải.
+- [x] Ghi `reports/figure-review.md`: hình đã có, kiểm tra và bảng cần đưa vào báo cáo.
 
 ## Đầu ra
 

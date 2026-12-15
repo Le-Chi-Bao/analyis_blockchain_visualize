@@ -1,0 +1,959 @@
+{
+  "generated_at": "2026-12-15T08:26:47.395956+00:00",
+  "claims": [
+    {
+      "claim_id": "tx_Bitcoin_2021",
+      "value": 97741463.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_Ethereum_2021",
+      "value": 461807363.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_Bitcoin_2022",
+      "value": 93055717.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Bitcoin_2022",
+      "value": -4.794020732020354,
+      "unit": "percent",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2022
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Ethereum_2022",
+      "value": 408543268.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Ethereum_2022",
+      "value": -11.533834076179506,
+      "unit": "percent",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2022
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Bitcoin_2023",
+      "value": 153371604.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Bitcoin_2023",
+      "value": 64.81696014442618,
+      "unit": "percent",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2023
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Ethereum_2023",
+      "value": 383100651.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Ethereum_2023",
+      "value": -6.2276431880894485,
+      "unit": "percent",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2023
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Bitcoin_2024",
+      "value": 192187675.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Bitcoin_2024",
+      "value": 25.308512128490236,
+      "unit": "percent",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2024
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Ethereum_2024",
+      "value": 429745984.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Ethereum_2024",
+      "value": 12.175738380564649,
+      "unit": "percent",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2024
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Bitcoin_2025",
+      "value": 153685518.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Bitcoin_2025",
+      "value": -20.033624424667195,
+      "unit": "percent",
+      "source_ids": "coinmetrics_btc_20261215T071609799988Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Bitcoin",
+        "metric": "N01",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tx_Ethereum_2025",
+      "value": 523937952.0,
+      "unit": "transactions",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tx_growth_Ethereum_2025",
+      "value": 21.918056597824997,
+      "unit": "percent",
+      "source_ids": "coinmetrics_eth_20261215T071611946324Z",
+      "table": "network-yearly",
+      "selector": {
+        "network": "Ethereum",
+        "metric": "N01",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent complete years; positive baseline"
+    },
+    {
+      "claim_id": "tvl_value_Ethereum_2025",
+      "value": 64417094407.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_share_selected_pct_Ethereum_2025",
+      "value": 80.53522834402658,
+      "unit": "percent",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2025
+      },
+      "column": "share_selected_pct",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_growth_Ethereum_2025",
+      "value": -1.1861255059221865,
+      "unit": "percent",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent valid year-end snapshots; positive baseline"
+    },
+    {
+      "claim_id": "tvl_value_Solana_2025",
+      "value": 7854030802.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_share_selected_pct_Solana_2025",
+      "value": 9.8192284188365,
+      "unit": "percent",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2025
+      },
+      "column": "share_selected_pct",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_growth_Solana_2025",
+      "value": -7.364744269176137,
+      "unit": "percent",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent valid year-end snapshots; positive baseline"
+    },
+    {
+      "claim_id": "tvl_value_BNB Smart Chain_2025",
+      "value": 6563302570.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_share_selected_pct_BNB Smart Chain_2025",
+      "value": 8.205540408672137,
+      "unit": "percent",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2025
+      },
+      "column": "share_selected_pct",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_growth_BNB Smart Chain_2025",
+      "value": 22.33689336722353,
+      "unit": "percent",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent valid year-end snapshots; positive baseline"
+    },
+    {
+      "claim_id": "tvl_value_Polygon PoS_2025",
+      "value": 1151804000.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_share_selected_pct_Polygon PoS_2025",
+      "value": 1.4400028284647866,
+      "unit": "percent",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2025
+      },
+      "column": "share_selected_pct",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_growth_Polygon PoS_2025",
+      "value": 33.79497667238436,
+      "unit": "percent",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2025
+      },
+      "column": "growth_yoy_pct",
+      "method": "adjacent valid year-end snapshots; positive baseline"
+    },
+    {
+      "claim_id": "tvl_end_Ethereum_2021",
+      "value": 92622957603.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_BNB Smart Chain_2021",
+      "value": 12794059092.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Solana_2021",
+      "value": 6432190593.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Polygon PoS_2021",
+      "value": 4935169741.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2021
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Ethereum_2022",
+      "value": 22211494495.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_BNB Smart Chain_2022",
+      "value": 4656728352.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Solana_2022",
+      "value": 210309782.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Polygon PoS_2022",
+      "value": 917135071.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2022
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Ethereum_2023",
+      "value": 28380179547.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_BNB Smart Chain_2023",
+      "value": 3472290481.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Solana_2023",
+      "value": 1368780060.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Polygon PoS_2023",
+      "value": 875329314.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2023
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Ethereum_2024",
+      "value": 65190333581.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_BNB Smart Chain_2024",
+      "value": 5364941343.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Solana_2024",
+      "value": 8478446721.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Polygon PoS_2024",
+      "value": 860872380.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2024
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Ethereum_2025",
+      "value": 64417094407.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Ethereum",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_BNB Smart Chain_2025",
+      "value": 6563302570.0,
+      "unit": "USD",
+      "source_ids": "tvl_BSC_20261215T071917497783Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "BNB Smart Chain",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Solana_2025",
+      "value": 7854030802.0,
+      "unit": "USD",
+      "source_ids": "tvl_Solana_20261215T071917983925Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Solana",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "tvl_end_Polygon PoS_2025",
+      "value": 1151804000.0,
+      "unit": "USD",
+      "source_ids": "tvl_Polygon_20261215T071918475724Z",
+      "table": "tvl-year-end",
+      "selector": {
+        "network": "Polygon PoS",
+        "year": 2025
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "ethereum_monthly_peak",
+      "value": 102706496869.0,
+      "unit": "USD",
+      "source_ids": "tvl_Ethereum_20261215T071916978661Z",
+      "table": "tvl-monthly",
+      "selector": {
+        "network": "Ethereum",
+        "period_end": "2021-11-30"
+      },
+      "column": "value",
+      "method": "maximum observed month-end snapshot in study period"
+    },
+    {
+      "claim_id": "approved_2022",
+      "value": 7127.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2022_20261215T072000969931Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2022,
+        "metric": "P02_total_ytd"
+      },
+      "column": "value",
+      "method": "Derived: manual approvals + machine acceptances in same 2022 report"
+    },
+    {
+      "claim_id": "approved_2023",
+      "value": 2985.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2023_20261215T072002021571Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2023,
+        "metric": "P02"
+      },
+      "column": "value",
+      "method": "As reported; no longitudinal constant-panel assumption"
+    },
+    {
+      "claim_id": "approved_2024",
+      "value": 5138.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2024_20261215T072003627763Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2024,
+        "metric": "P02"
+      },
+      "column": "value",
+      "method": "As reported; no longitudinal constant-panel assumption"
+    },
+    {
+      "claim_id": "sector_2022_defi",
+      "value": 30.5,
+      "unit": "percent",
+      "source_ids": "dappradar_2022_20261215T072000969931Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2022,
+        "metric": "P04_approved",
+        "category_normalized": "defi"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2022_defi",
+      "value": 7127.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2022_20261215T072000969931Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2022,
+        "metric": "P04_approved",
+        "category_normalized": "defi"
+      },
+      "column": "denominator",
+      "method": "Derived manual + machine approvals, same report"
+    },
+    {
+      "claim_id": "sector_2022_gaming",
+      "value": 18.9,
+      "unit": "percent",
+      "source_ids": "dappradar_2022_20261215T072000969931Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2022,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2022_gaming",
+      "value": 7127.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2022_20261215T072000969931Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2022,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "denominator",
+      "method": "Derived manual + machine approvals, same report"
+    },
+    {
+      "claim_id": "sector_2023_gaming",
+      "value": 21.0,
+      "unit": "percent",
+      "source_ids": "dappradar_2023_20261215T072002021571Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2023,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2023_gaming",
+      "value": 2985.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2023_20261215T072002021571Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2023,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "denominator",
+      "method": "reported"
+    },
+    {
+      "claim_id": "sector_2023_nft_collections",
+      "value": 25.0,
+      "unit": "percent",
+      "source_ids": "dappradar_2023_20261215T072002021571Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2023,
+        "metric": "P04_approved",
+        "category_normalized": "nft_collections"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2023_nft_collections",
+      "value": 2985.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2023_20261215T072002021571Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2023,
+        "metric": "P04_approved",
+        "category_normalized": "nft_collections"
+      },
+      "column": "denominator",
+      "method": "reported"
+    },
+    {
+      "claim_id": "sector_2024_defi",
+      "value": 18.7,
+      "unit": "percent",
+      "source_ids": "dappradar_2024_20261215T072003627763Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2024,
+        "metric": "P04_approved",
+        "category_normalized": "defi"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2024_defi",
+      "value": 5138.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2024_20261215T072003627763Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2024,
+        "metric": "P04_approved",
+        "category_normalized": "defi"
+      },
+      "column": "denominator",
+      "method": "reported"
+    },
+    {
+      "claim_id": "sector_2024_gaming",
+      "value": 31.1,
+      "unit": "percent",
+      "source_ids": "dappradar_2024_20261215T072003627763Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2024,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "value",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "sector_denominator_2024_gaming",
+      "value": 5138.0,
+      "unit": "dapps",
+      "source_ids": "dappradar_2024_20261215T072003627763Z",
+      "table": "project-summary",
+      "selector": {
+        "year": 2024,
+        "metric": "P04_approved",
+        "category_normalized": "gaming"
+      },
+      "column": "denominator",
+      "method": "reported"
+    },
+    {
+      "claim_id": "survey_operating_before_2023",
+      "value": 28.3,
+      "unit": "percent",
+      "source_ids": "economist_2024_20261215T072154298494Z",
+      "table": "adoption-summary",
+      "selector": {
+        "comparison_status": "context_only_not_sector_rate",
+        "state_normalized": "operating_before_2023"
+      },
+      "column": "percentage",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "survey_started_using_2023",
+      "value": 30.6,
+      "unit": "percent",
+      "source_ids": "economist_2024_20261215T072154298494Z",
+      "table": "adoption-summary",
+      "selector": {
+        "comparison_status": "context_only_not_sector_rate",
+        "state_normalized": "started_using_2023"
+      },
+      "column": "percentage",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "survey_planned_2024",
+      "value": 27.5,
+      "unit": "percent",
+      "source_ids": "economist_2024_20261215T072154298494Z",
+      "table": "adoption-summary",
+      "selector": {
+        "comparison_status": "context_only_not_sector_rate",
+        "state_normalized": "planned_2024"
+      },
+      "column": "percentage",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "survey_not_using_or_planning",
+      "value": 13.5,
+      "unit": "percent",
+      "source_ids": "economist_2024_20261215T072154298494Z",
+      "table": "adoption-summary",
+      "selector": {
+        "comparison_status": "context_only_not_sector_rate",
+        "state_normalized": "not_using_or_planning"
+      },
+      "column": "percentage",
+      "method": "reported or source-derived as documented"
+    },
+    {
+      "claim_id": "survey_total_sample",
+      "value": 3500.0,
+      "unit": "respondents",
+      "source_ids": "economist_2024_20261215T072154298494Z",
+      "table": "adoption-summary",
+      "selector": {
+        "comparison_status": "context_only_not_sector_rate",
+        "state_normalized": "operating_before_2023"
+      },
+      "column": "sample_n",
+      "method": "reported or source-derived as documented"
+    }
+  ],
+  "report_sha256": "8c046d034f744b000cd6da0653c30be9cd296219e4533b7db5867673ee934af2"
+}

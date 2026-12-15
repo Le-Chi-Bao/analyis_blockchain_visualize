@@ -4,12 +4,18 @@ Dự án Python phục vụ báo cáo tiếng Việt về Blockchain và tài s�
 2021–2025. Trạng thái thực tế và nhiệm vụ tiếp theo nằm tại
 [docs/project-status.md](docs/project-status.md).
 
+Đọc kết quả tại [báo cáo tiếng Việt](reports/final-report.md),
+[notebook đã thực thi](notebooks/blockchain-analysis.ipynb) hoặc mở bản HTML
+`outputs/blockchain-analysis.html` tại máy. Bộ hình C01–C08 trong `outputs/figures/`.
+
 ## Cấu trúc
 
 - `src/`: thu thập, trích bằng chứng, làm sạch và kiểm tra.
 - `data/processed/`: bảng sạch, danh mục nguồn và cờ kiểm tra.
 - `reports/`: định nghĩa, phương pháp tái tạo, độ phủ và kết quả kiểm tra.
 - `docs/`: hướng dẫn nhiệm vụ và log bàn giao.
+- `notebooks/`: notebook phân tích, đọc dữ liệu cục bộ và dùng lại logic `src/`.
+- `outputs/`: hình, CSV dữ liệu hình và HTML notebook nhúng ảnh.
 
 Xem [cách chạy](reports/reproduction.md), [độ phủ và giới hạn](reports/data-coverage.md)
 trước khi sử dụng số liệu. Dữ liệu thiếu được giữ trống, không thay bằng 0.
@@ -23,6 +29,18 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe src/check_environment.py
 ```
+
+Từ CSV sạch đã có, tái tạo phân tích/biểu đồ và chạy notebook kernel mới không cần mạng:
+
+```powershell
+.\.venv\Scripts\python.exe src/prepare.py
+.\.venv\Scripts\python.exe src/validate_preparation.py
+.\.venv\Scripts\python.exe src/visualize.py
+.\.venv\Scripts\python.exe src/build_report.py
+.\.venv\Scripts\python.exe src/execute_notebook.py
+```
+
+[Kiểm tra cuối](reports/final-validation.md) đã đối chiếu lại toàn bộ pipeline từ raw cục bộ.
 
 `.env` là cấu hình tùy chọn do người dùng tự tạo theo `.env.example`; không đưa khóa lên Git.
 

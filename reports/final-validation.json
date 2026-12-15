@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-12-15T08:26:51.533002+00:00",
+  "result": "PASS",
+  "before_archive": "tmp/final-validation/20261215T082611144190Z",
+  "commands": [
+    {
+      "script": "clean.py",
+      "exit_code": 0,
+      "seconds": 2.02,
+      "stdout": "{\n  \"network-daily\": {\n    \"rows\": 14608,\n    \"missing\": 3652,\n    \"not_comparable\": 0,\n    \"duplicate_keys\": 0\n  },\n  \"tvl-daily\": {\n    \"rows\": 7304,\n    \"missing\": 75,\n    \"not_comparable\": 0,\n    \"duplicate_keys\": 0\n  },\n  \"project-observations\": {\n    \"rows\": 11,\n    \"missing\": 1,\n    \"not_comparable\": 1,\n    \"duplicate_keys\": 0\n  },\n  \"adoption-evidence\": {\n    \"rows\": 19,\n    \"missing\": 15,\n    \"not_comparable\": 4,\n    \"duplicate_keys\": 0\n  },\n  \"smart-contract-cases\": {\n    \"rows\": 4,\n    \"missing\": 0,\n    \"not_comparable\": 0,\n    \"duplicate_keys\": 0\n  }\n}\nPASS: raw unchanged (41 files); 6 anomaly flags retained\n",
+      "stderr": ""
+    },
+    {
+      "script": "validate_clean.py",
+      "exit_code": 0,
+      "seconds": 3.53,
+      "stdout": "PASS: 18260 daily cells compared; 30 first/middle/last samples; all raw hashes unchanged; rerun identical.\n",
+      "stderr": ""
+    },
+    {
+      "script": "prepare.py",
+      "exit_code": 0,
+      "seconds": 1.91,
+      "stdout": "{\n  \"network-monthly\": 240,\n  \"network-yearly\": 20,\n  \"tvl-monthly\": 240,\n  \"tvl-year-end\": 20,\n  \"marketcap-year-end\": 10,\n  \"project-summary\": 14,\n  \"adoption-summary\": 19\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "validate_preparation.py",
+      "exit_code": 0,
+      "seconds": 5.61,
+      "stdout": "PASS: 260 flow periods, 270 exact snapshots, 12 boundary cases; source/evidence/growth checks passed.\n",
+      "stderr": ""
+    },
+    {
+      "script": "visualize.py",
+      "exit_code": 0,
+      "seconds": 5.39,
+      "stdout": "Created 8 official PNGs at 220 dpi, 8 figure-data CSVs, evidence-tables.md and figure-manifest.json\n",
+      "stderr": ""
+    },
+    {
+      "script": "build_report.py",
+      "exit_code": 0,
+      "seconds": 2.17,
+      "stdout": "Created final-report.md; 71 numeric claims linked to local tables and source IDs.\n",
+      "stderr": ""
+    },
+    {
+      "script": "execute_notebook.py",
+      "exit_code": 0,
+      "seconds": 17.64,
+      "stdout": "PASS: fresh kernel executed 9 code cells, zero errors, external network blocked; exported embedded HTML.\n",
+      "stderr": "[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n"
+    }
+  ],
+  "raw_files_unchanged": 41,
+  "identical_outputs": [
+    "data/processed/adoption-evidence.csv",
+    "data/processed/adoption-summary.csv",
+    "data/processed/anomaly-flags.csv",
+    "data/processed/marketcap-year-end.csv",
+    "data/processed/network-daily.csv",
+    "data/processed/network-monthly.csv",
+    "data/processed/network-yearly.csv",
+    "data/processed/project-observations.csv",
+    "data/processed/project-summary.csv",
+    "data/processed/smart-contract-cases.csv",
+    "data/processed/source-registry.csv",
+    "data/processed/tvl-daily.csv",
+    "data/processed/tvl-monthly.csv",
+    "data/processed/tvl-year-end.csv",
+    "outputs/figure-data/C01.csv",
+    "outputs/figure-data/C02.csv",
+    "outputs/figure-data/C03.csv",
+    "outputs/figure-data/C04.csv",
+    "outputs/figure-data/C05.csv",
+    "outputs/figure-data/C06.csv",
+    "outputs/figure-data/C07.csv",
+    "outputs/figure-data/C08.csv",
+    "outputs/figures/C01-project-evidence.png",
+    "outputs/figures/C02-approved-dapp-sectors.png",
+    "outputs/figures/C03-network-transactions.png",
+    "outputs/figures/C04-transfer-evidence.png",
+    "outputs/figures/C05-tvl-monthly.png",
+    "outputs/figures/C06-tvl-comparison.png",
+    "outputs/figures/C07-smart-contract-evidence.png",
+    "outputs/figures/C08-adoption-evidence.png",
+    "reports/final-report.md",
+    "outputs/blockchain-analysis.html",
+    "reports/evidence-tables.md"
+  ],
+  "changed_files": [
+    "reports/report-claims.json",
+    "notebooks/blockchain-analysis.ipynb"
+  ],
+  "explained_changes": "Only generated timestamps/execution metadata; notebook semantic content, HTML text and embedded images, and claim values unchanged",
+  "numeric_claims": 71,
+  "internal_links_checked": 287,
+  "notebook_code_cells": 9,
+  "figures": 8,
+  "external_network_attempts": 0,
+  "figure_review": "All reviewed at T10; hashes unchanged so no repeat visual inspection required"
+}

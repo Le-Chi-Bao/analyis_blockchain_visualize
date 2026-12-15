@@ -1,0 +1,98 @@
+{
+  "figures": [
+    {
+      "code": "C01",
+      "path": "outputs/figures/C01-project-evidence.png",
+      "sha256": "289887e0e7bf6d41a2f666fb1866e835dc749b0c3d051284134628cf1a67980e",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C01.csv",
+      "data_rows": 14
+    },
+    {
+      "code": "C02",
+      "path": "outputs/figures/C02-approved-dapp-sectors.png",
+      "sha256": "0f0174a74f72abf7724d8bbc6251157dd18072de5e8734b761b7b59f22b36cf0",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C02.csv",
+      "data_rows": 6
+    },
+    {
+      "code": "C03",
+      "path": "outputs/figures/C03-network-transactions.png",
+      "sha256": "5cdeda33534d5b4c28f6c39b16102dc3548a6190ae7922c93b0d0f2d738c9df1",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C03.csv",
+      "data_rows": 120
+    },
+    {
+      "code": "C04",
+      "path": "outputs/figures/C04-transfer-evidence.png",
+      "sha256": "11f0267973708428ee64eb8ae6e934ed05850b0d3b7c260c9067830fe76840cd",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C04.csv",
+      "data_rows": 10
+    },
+    {
+      "code": "C05",
+      "path": "outputs/figures/C05-tvl-monthly.png",
+      "sha256": "90659acfa6c51a5ee7c7f8427659f2d14768f030b4960503a312fd34e05cce20",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C05.csv",
+      "data_rows": 240
+    },
+    {
+      "code": "C06",
+      "path": "outputs/figures/C06-tvl-comparison.png",
+      "sha256": "2ae86c5e5df9c004c707fe0d9db4ef4a4613c56055da1503d5638c69689cca83",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C06.csv",
+      "data_rows": 4
+    },
+    {
+      "code": "C07",
+      "path": "outputs/figures/C07-smart-contract-evidence.png",
+      "sha256": "0554d1c300ad2583fb81a51fba302c92ed2d90056966589da6a36630ad14c0f6",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C07.csv",
+      "data_rows": 4
+    },
+    {
+      "code": "C08",
+      "path": "outputs/figures/C08-adoption-evidence.png",
+      "sha256": "eef7d3f84e822a8b2f3d87a2d9ac04c158639aab8cfd5785f129cdab231775f7",
+      "dpi": 220,
+      "figure_data": "outputs/figure-data/C08.csv",
+      "data_rows": 19
+    }
+  ],
+  "inputs": {
+    "network-monthly": {
+      "rows": 240,
+      "sha256": "225b6e2703aa3fb5cda6ae87fccae651042d19750e2d13cf69fd59aff410c06c"
+    },
+    "network-yearly": {
+      "rows": 20,
+      "sha256": "a3bcf83501b069652f9eacb48d69f6f03f5b34c8f1bcf56e21bcf77ace72657e"
+    },
+    "tvl-monthly": {
+      "rows": 240,
+      "sha256": "07be00ccd7537c3241af204f64a62204d8e26b34cf7ace7e3e05537e914b024e"
+    },
+    "tvl-year-end": {
+      "rows": 20,
+      "sha256": "794ae5608e9ef10a27c6f96ceb341af520d4382cdbe46edab372a6861a91151f"
+    },
+    "marketcap-year-end": {
+      "rows": 10,
+      "sha256": "04f283c7bcd772a64c07292a59d98ae7b41f1e280d4e5374602348c4459bcb2b"
+    },
+    "project-summary": {
+      "rows": 14,
+      "sha256": "88dcfc2c905c836be91841a08b319c999d105b105146e0d1f4470e274a0ee2c6"
+    },
+    "adoption-summary": {
+      "rows": 19,
+      "sha256": "2dc3cde171ac54b0679854ca8318de7513ecfba37bf81bfbc453c02ded126cfc"
+    }
+  }
+}

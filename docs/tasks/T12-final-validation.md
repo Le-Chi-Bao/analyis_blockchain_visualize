@@ -13,12 +13,12 @@ Phụ thuộc: T11 hoàn thành.
 
 ## Checklist
 
-- [ ] Chạy clean → prepare → visualize và notebook kernel mới từ dữ liệu gốc đã lưu.
-- [ ] Không tải lại hoặc ghi đè bản gốc; giữ bản đối chiếu đầu ra trước chạy.
-- [ ] So sánh kết quả tính lại với bảng/hình/báo cáo, kiểm tra nguồn và liên kết.
-- [ ] Kiểm tra đủ nội dung, giới hạn và vấn đề API còn ảnh hưởng.
-- [ ] Xem hình thay đổi; không cần lặp kiểm tra hình không đổi đã có bằng chứng.
-- [ ] Ghi `reports/final-validation.md`: lệnh, kết quả, sửa chữa và hạn chế.
+- [x] Chạy clean → prepare → visualize và notebook kernel mới từ dữ liệu gốc đã lưu.
+- [x] Không tải lại hoặc ghi đè bản gốc; giữ bản đối chiếu đầu ra trước chạy.
+- [x] So sánh kết quả tính lại với bảng/hình/báo cáo, kiểm tra nguồn và liên kết.
+- [x] Kiểm tra đủ nội dung, giới hạn và vấn đề API còn ảnh hưởng.
+- [x] Xem hình thay đổi; không cần lặp kiểm tra hình không đổi đã có bằng chứng.
+- [x] Ghi `reports/final-validation.md`: lệnh, kết quả, sửa chữa và hạn chế.
 
 ## Đầu ra
 

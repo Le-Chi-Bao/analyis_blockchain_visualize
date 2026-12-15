@@ -13,11 +13,11 @@ Phụ thuộc: T10 hoàn thành.
 
 ## Checklist
 
-- [ ] Notebook dùng dữ liệu cục bộ và logic từ `src/`, không yêu cầu tải lại mạng.
-- [ ] Báo cáo theo bảy bước, liên kết tương đối tới hình/bằng chứng.
-- [ ] Nhận xét có số, kỳ, nguồn và giới hạn; không suy nguyên nhân từ tương quan.
-- [ ] Khảo sát khác phương pháp dùng bảng; thiếu dữ liệu ghi rõ.
-- [ ] Cập nhật reproduction với lệnh thật, tách tải mạng khỏi tái tạo offline.
+- [x] Notebook dùng dữ liệu cục bộ và logic từ `src/`, không yêu cầu tải lại mạng.
+- [x] Báo cáo theo bảy bước, liên kết tương đối tới hình/bằng chứng.
+- [x] Nhận xét có số, kỳ, nguồn và giới hạn; không suy nguyên nhân từ tương quan.
+- [x] Khảo sát khác phương pháp dùng bảng; thiếu dữ liệu ghi rõ.
+- [x] Cập nhật reproduction với lệnh thật, tách tải mạng khỏi tái tạo offline.
 
 ## Đầu ra
 

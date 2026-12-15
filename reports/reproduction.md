@@ -57,11 +57,51 @@ bộ chuỗi với raw, mẫu đầu/giữa/cuối, bảng bằng chứng, kho�
 các CSV có cùng hash. Báo cáo kiểm tra nằm trong `reports/cleaning-checks.json`,
 `reports/validation-checks.json`, [nhật ký làm sạch](cleaning-log.md), [độ phủ](data-coverage.md).
 
-`prepare.py`, `visualize.py` và notebook thuộc các stage sau, chưa được tạo hoặc chạy.
-Lệnh Jupyter sau chỉ để mở môi trường soạn notebook:
+## Tái tạo phân tích và báo cáo offline (T08–T12)
+
+Đã có `prepare.py`, `validate_preparation.py`, `visualize.py`, `build_report.py`, notebook
+đã thực thi và HTML nhúng ảnh. Từ các bảng sạch đã có trong repo, không cần API hoặc `.env`:
+
+```powershell
+.\.venv\Scripts\python.exe src/prepare.py
+.\.venv\Scripts\python.exe src/validate_preparation.py
+.\.venv\Scripts\python.exe src/visualize.py
+.\.venv\Scripts\python.exe src/build_report.py
+.\.venv\Scripts\python.exe src/execute_notebook.py
+```
+
+Notebook gọi lại prepare/validate/visualize/build_report, đọc dữ liệu cục bộ và chặn kết nối
+ngoài máy trong kernel. `execute_notebook.py` mở kernel mới bằng đúng interpreter gọi script,
+không phụ thuộc kernel Python hệ thống và không cần đăng ký kernel toàn máy. Đầu ra:
+`notebooks/blockchain-analysis.ipynb`, `outputs/blockchain-analysis.html` (ảnh nhúng),
+`reports/final-report.md`, `outputs/figures/C01–C08-*.png` và CSV trong `outputs/figure-data/`.
+Không dùng `build_notebook.py` khi chỉ muốn chạy lại: script đó tạo lại template và xóa output
+notebook cũ; chỉ chạy khi chủ ý sửa/tạo template, rồi phải thực thi lại.
+
+Để mở notebook tương tác:
 
 ```powershell
 .\.venv\Scripts\python.exe -m jupyter lab
 ```
 
-Chưa có notebook để thực thi nbconvert. Không coi thiết lập môi trường là chạy pipeline nghiên cứu.
+## Kiểm tra toàn bộ từ raw đã lưu
+
+Máy hiện tại có đủ 41 file raw khớp registry; một bản clone Git chưa bao gồm raw.
+Không gọi collect khi muốn đối chiếu snapshot đã chốt. Lệnh đã chạy thành công:
+
+```powershell
+.\.venv\Scripts\python.exe src/final_validate.py
+```
+
+Lệnh sao lưu đầu ra hiện có vào `tmp/final-validation/<UTC>/` trước khi chạy
+clean → validate_clean → prepare → validate_preparation → visualize → build_report → notebook
+kernel mới. Mỗi script được gọi qua `run_offline.py`, chặn kết nối ngoài loopback; notebook
+tự chặn trong kernel. So sánh CSV/PNG/Markdown bằng hash; notebook bằng nội dung và output
+ngữ nghĩa, HTML bằng chữ/ảnh nhúng (metadata thời gian thực thi có thể đổi).
+Đối chiếu 71 con số báo cáo theo bảng/bộ lọc và source_id; raw phải đúng hash trước/sau.
+[Kết quả T12](final-validation.md) và `reports/final-validation.json` ghi lệnh, so sánh,
+vị trí bản trước và hạn chế. Bản sao cục bộ trong `tmp/` không đưa lên Git.
+
+Trong lần kiểm tra đầu T12, hash văn bản chuẩn hóa LF khác byte CRLF của báo cáo Windows;
+đã sửa `build_report.py` băm `read_bytes()` và chạy lại toàn bộ đạt. Nội dung/số liệu không đổi.
+Tải lại URL tạo snapshot mới, không mặc định trùng hash lịch sử.

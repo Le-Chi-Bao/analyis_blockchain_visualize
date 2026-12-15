@@ -12,10 +12,10 @@ Phụ thuộc: T07 hoàn thành.
 
 ## Checklist
 
-- [ ] Mỗi câu hỏi có chỉ tiêu, bảng/trường đầu vào, phép tổng hợp, đơn vị và kỳ.
-- [ ] Chốt hình hoặc bảng bằng chứng C01–C08 theo điều kiện stage 04.
-- [ ] Nêu cách hiện kỳ thiếu, khảo sát khác mẫu, lĩnh vực nhiều nhãn và phạm vi mạng.
-- [ ] Chốt chú thích; không yêu cầu chỉ tiêu không có trong dữ liệu sạch.
+- [x] Mỗi câu hỏi có chỉ tiêu, bảng/trường đầu vào, phép tổng hợp, đơn vị và kỳ.
+- [x] Chốt hình hoặc bảng bằng chứng C01–C08 theo điều kiện stage 04.
+- [x] Nêu cách hiện kỳ thiếu, khảo sát khác mẫu, lĩnh vực nhiều nhãn và phạm vi mạng.
+- [x] Chốt chú thích; không yêu cầu chỉ tiêu không có trong dữ liệu sạch.
 
 ## Đầu ra
 

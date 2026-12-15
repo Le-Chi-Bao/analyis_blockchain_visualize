@@ -125,4 +125,6 @@ Không có số không đổi được kiểu, số âm/vô hạn hoặc xung đ
 Sáu điểm biến động lớn được [gắn cờ](../data/processed/anomaly-flags.csv) để rà soát, giữ nguyên;
 cờ theo ngưỡng không chứng minh lỗi dữ liệu và không phải lý do loại điểm.
 
-Chưa tạo bảng tổng hợp, biểu đồ hoặc notebook. T08 phải dùng các giới hạn trên khi chốt thiết kế.
+Tại checkpoint T07 chưa tạo bảng tổng hợp, biểu đồ hoặc notebook. Các bước sau dùng những
+giới hạn này; đầu ra hiện tại xem [thiết kế](chart-spec.md), [kiểm tra chuẩn bị](preparation-checks.md)
+và [báo cáo](final-report.md).

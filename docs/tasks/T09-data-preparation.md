@@ -12,11 +12,11 @@ Phụ thuộc: T08 hoàn thành.
 
 ## Checklist
 
-- [ ] Tạo `src/prepare.py` và bảng tháng/năm theo stage 06.
-- [ ] Tổng số giao dịch/giá trị chuyển có observed_days, expected_days, is_complete.
-- [ ] TVL/vốn hóa lấy đúng ngày cuối kỳ; thiếu giữ thiếu.
-- [ ] Tăng trưởng chỉ qua kỳ liền nhau đầy đủ, cùng định nghĩa, mẫu số dương.
-- [ ] Cơ cấu dự án/khảo sát giữ đúng mẫu và nguồn, không cộng trùng.
+- [x] Tạo `src/prepare.py` và bảng tháng/năm theo stage 06.
+- [x] Tổng số giao dịch/giá trị chuyển có observed_days, expected_days, is_complete.
+- [x] TVL/vốn hóa lấy đúng ngày cuối kỳ; thiếu giữ thiếu.
+- [x] Tăng trưởng chỉ qua kỳ liền nhau đầy đủ, cùng định nghĩa, mẫu số dương.
+- [x] Cơ cấu dự án/khảo sát giữ đúng mẫu và nguồn, không cộng trùng.
 
 ## Đầu ra
 

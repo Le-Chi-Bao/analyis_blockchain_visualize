@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-15T08:26:44.025689+00:00",
+  "result": "PASS",
+  "flow_periods": 260,
+  "exact_snapshots": 270,
+  "boundary_cases": [
+    "one missing day",
+    "all missing period",
+    "true zero",
+    "leap month",
+    "leap year",
+    "missing last day",
+    "nonadjacent years",
+    "zero growth baseline",
+    "zero/missing share denominator",
+    "incomplete four-chain share",
+    "multichain project deduplication",
+    "reject token-only input"
+  ],
+  "outputs": {
+    "network-monthly": {
+      "rows": 240,
+      "sha256": "225b6e2703aa3fb5cda6ae87fccae651042d19750e2d13cf69fd59aff410c06c"
+    },
+    "network-yearly": {
+      "rows": 20,
+      "sha256": "a3bcf83501b069652f9eacb48d69f6f03f5b34c8f1bcf56e21bcf77ace72657e"
+    },
+    "tvl-monthly": {
+      "rows": 240,
+      "sha256": "07be00ccd7537c3241af204f64a62204d8e26b34cf7ace7e3e05537e914b024e"
+    },
+    "tvl-year-end": {
+      "rows": 20,
+      "sha256": "794ae5608e9ef10a27c6f96ceb341af520d4382cdbe46edab372a6861a91151f"
+    },
+    "marketcap-year-end": {
+      "rows": 10,
+      "sha256": "04f283c7bcd772a64c07292a59d98ae7b41f1e280d4e5374602348c4459bcb2b"
+    },
+    "project-summary": {
+      "rows": 14,
+      "sha256": "88dcfc2c905c836be91841a08b319c999d105b105146e0d1f4470e274a0ee2c6"
+    },
+    "adoption-summary": {
+      "rows": 19,
+      "sha256": "2dc3cde171ac54b0679854ca8318de7513ecfba37bf81bfbc453c02ded126cfc"
+    }
+  }
+}

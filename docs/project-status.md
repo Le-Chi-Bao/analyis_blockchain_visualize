@@ -2,16 +2,16 @@
 
 ## Tiếp tục từ đây
 
-- Nhiệm vụ tiếp theo: [T08 — Thiết kế biểu đồ](tasks/T08-chart-design.md).
-- Nhiệm vụ đang làm: không có; đã hoàn thành phạm vi ba stage được giao.
-- Bàn giao mới nhất: [T07 — Bàn giao ba stage](handoffs/T07-20261215-073355.md).
-- Vướng mắc hiện tại: không chặn T08; N02 thiếu ở nguồn Community, Solana thiếu 75 ngày đầu, dự án/khảo sát chưa đủ chuỗi; xem báo cáo độ phủ.
-- Bước đầu tiên: đọc T08, [độ phủ](../reports/data-coverage.md), [nhật ký làm sạch](../reports/cleaning-log.md) và log T07; thiết kế theo dữ liệu thực tế.
+- Nhiệm vụ tiếp theo: không còn T01–T12; xem báo cáo và log T12 để sử dụng/bổ sung bằng chứng.
+- Nhiệm vụ đang làm: không có; hoàn thành phạm vi ba stage 04, 06, 07.
+- Bàn giao mới nhất: [T12](handoffs/T12-20261215-082814.md).
+- Vướng mắc hiện tại: không có lỗi chạy còn mở; các khoảng thiếu N02, dự án và khảo sát là giới hạn được ghi trong báo cáo, không phải giá trị 0.
+- Bước đầu tiên: đọc [báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb), [kiểm tra cuối](../reports/final-validation.md) và [cách chạy](../reports/reproduction.md).
 
 ## Hiện trạng
 
-T01–T07 đã hoàn thành; stage 01, 05, 02, 03 hoàn thành. T08–T12 chưa bắt đầu.
-Đã có môi trường Python, 41 bản raw có hash, năm CSV sạch và bảng cờ; kiểm tra tái chạy đạt. Chưa có bảng tổng hợp, notebook hoặc biểu đồ.
+T01–T12 và cả bảy stage đã hoàn thành theo tiêu chí; phiên tiếp tục hoàn thành 04, 06, 07.
+Đã có môi trường Python, 41 bản raw có hash, năm CSV sạch, bảy CSV phân tích, tám PNG C01–C08, notebook thực thi và báo cáo tiếng Việt. T12 tái tạo offline đạt; raw và kết quả phân tích/hình không đổi.
 Ngày khởi tạo tài liệu: 15/12/2026. Đây không phải ngày chốt dữ liệu nghiên cứu.
 
 ## Theo dõi nhiệm vụ
@@ -25,11 +25,11 @@ Ngày khởi tạo tài liệu: 15/12/2026. Đây không phải ngày chốt d�
 | [T05](tasks/T05-project-data.md) | 02 | T01, T02 | Hoàn thành | Codex | [Mã trích](../src/extract_projects.py), [nguồn](../data/processed/source-registry.csv); 11 quan sát 2022–2024; thiếu kỳ đã ghi | [Log T05](handoffs/T05-20261215-072147.md) |
 | [T06](tasks/T06-enterprise-evidence.md) | 02 | T01, T02 | Hoàn thành | Codex | [Độ phủ](../reports/data-coverage.md), [mã trích](../src/extract_enterprise.py); 4 trạng thái khảo sát bối cảnh, 4 ví dụ, 2 phiếu sàng lọc | [Log T06](handoffs/T06-20261215-072736.md) |
 | [T07](tasks/T07-data-cleaning.md) | 03 | T03, T04, T05, T06 | Hoàn thành | Codex | [Nhật ký](../reports/cleaning-log.md), [độ phủ](../reports/data-coverage.md), [validation](../reports/validation-checks.json); 5 CSV sạch, 18260 ô đối chiếu, tái chạy giống hash | [Log T07](handoffs/T07-20261215-073355.md) |
-| [T08](tasks/T08-chart-design.md) | 04 | T07 | Chưa bắt đầu | — | — | — |
-| [T09](tasks/T09-data-preparation.md) | 06 | T08 | Chưa bắt đầu | — | — | — |
-| [T10](tasks/T10-figures.md) | 07 | T09 | Chưa bắt đầu | — | — | — |
-| [T11](tasks/T11-notebook-report.md) | 07 | T10 | Chưa bắt đầu | — | — | — |
-| [T12](tasks/T12-final-validation.md) | 07 | T11 | Chưa bắt đầu | — | — | — |
+| [T08](tasks/T08-chart-design.md) | 04 | T07 | Hoàn thành | Codex | [Thiết kế](../reports/chart-spec.md); đủ C01–C08 và Q01–Q07 | [Log T08](handoffs/T08-20261215-081004.md) |
+| [T09](tasks/T09-data-preparation.md) | 06 | T08 | Hoàn thành | Codex | [Đối soát](../reports/preparation-checks.md), [manifest](../reports/preparation-manifest.json); bảy CSV | [Log T09](handoffs/T09-20261215-081257.md) |
+| [T10](tasks/T10-figures.md) | 07 | T09 | Hoàn thành | Codex | [Rà hình](../reports/figure-review.md), [bảng bằng chứng](../reports/evidence-tables.md); tám PNG 220 dpi | [Log T10](handoffs/T10-20261215-081704.md) |
+| [T11](tasks/T11-notebook-report.md) | 07 | T10 | Hoàn thành | Codex | [Báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb); chín ô mã không lỗi, hash báo cáo đã sửa | [Log T11](handoffs/T11-20261215-082558.md) |
+| [T12](tasks/T12-final-validation.md) | 07 | T11 | Hoàn thành | Codex | [Kiểm tra cuối](../reports/final-validation.md); pipeline offline và đối chiếu đầu ra đạt | [Log T12](handoffs/T12-20261215-082814.md) |
 
 Phụ thuộc xuyên chuỗi được kế thừa; T03 nhận định nghĩa T01 qua T02.
 Thực hiện tuần tự mặc định; chỉ chuyển việc độc lập khi có lý do ghi trong log.
@@ -44,10 +44,10 @@ Stage dẫn xuất từ nhiệm vụ: 01 = T01; 02 = T03–T06; 03 = T07;
 | 01 — Phân tích vấn đề | Hoàn thành | Codex | [Brief](../reports/research-brief.md), [từ điển](../reports/metric-dictionary.md) | Đủ bảy nội dung; định nghĩa, đơn vị, tổng hợp và giới hạn; liên kết hợp lệ | Định nghĩa đã dùng ở T02–T07; nguồn thực tế xem độ phủ |
 | 02 — Thu thập | Hoàn thành | Codex | [Nguồn](../data/processed/source-registry.csv), [độ phủ](../reports/data-coverage.md), [kiểm kê](../reports/collection-inventory.md) | 41 bản raw; schema/kỳ/mẫu và hash đạt; nguồn thiếu đã ghi | Giữ khoảng thiếu và giới hạn khi thiết kế/vẽ |
 | 03 — Làm sạch | Hoàn thành | Codex | [Nhật ký](../reports/cleaning-log.md), [validation](../reports/validation-checks.json), [CSV](../data/processed/network-daily.csv) | 5 bảng sạch, nguồn/khóa/thiếu/đối chiếu toàn chuỗi và tái chạy đạt; raw bất biến | T08 nhận giới hạn; không có dữ liệu cấp ID dự án |
-| 04 — Chọn biểu đồ | Chưa bắt đầu | — | — | — | Thiết kế từ 01, xác nhận bằng độ phủ thực tế của 02/03 |
+| 04 — Chọn biểu đồ | Hoàn thành | Codex | [Thiết kế C01–C08](../reports/chart-spec.md) | Đủ Q01–Q07, đầu vào thật, bảng thiếu/giới hạn rõ | Đã dùng ở T09–T12 |
 | 05 — Công cụ | Hoàn thành | Codex | [Tái tạo](../reports/reproduction.md), [requirements](../requirements.txt) | Python 3.12.5; imports/config/font và pip check đạt | T03 tiếp nhận môi trường |
-| 06 — Chuẩn bị dữ liệu | Chưa bắt đầu | — | — | — | Chờ dữ liệu sạch 03 và thiết kế 04 |
-| 07 — Trực quan hóa và báo cáo | Chưa bắt đầu | — | — | — | Chờ bảng 06 và thiết kế 04 |
+| 06 — Chuẩn bị dữ liệu | Hoàn thành | Codex | [Kiểm tra](../reports/preparation-checks.md), [manifest](../reports/preparation-manifest.json) | Bảy bảng; 260 tổng lưu lượng, 270 snapshot, 12 trường hợp biên đạt | Đã dùng ở hình và báo cáo |
+| 07 — Trực quan hóa và báo cáo | Hoàn thành | Codex | [Báo cáo](../reports/final-report.md), [notebook](../notebooks/blockchain-analysis.ipynb), [kiểm tra cuối](../reports/final-validation.md), [hình C01](../outputs/figures/C01-project-evidence.png) | Tám PNG đã mở rà; chín ô mã kernel mới; 71 con số khớp; raw bất biến, tái chạy offline đạt | Không còn T01–T12; giữ giới hạn dữ liệu |
 
 ## Quyết định đã chốt
 
@@ -68,6 +68,9 @@ Stage dẫn xuất từ nhiệm vụ: 01 = T01; 02 = T03–T06; 03 = T07;
 | D13 | Mốc TVL cuối kỳ là snapshot gắn ngày cuối kỳ nguồn ở 00:00 UTC, giữ timestamp thực | T04, T07–T12 |
 | D14 | Khảo sát đa ngành chỉ làm bối cảnh; không suy thành tỷ lệ riêng từng ngành | T06–T12 |
 | D15 | Người dùng giao ba stage tiếp theo trong phiên: 05, 02, 03 (T02–T07); dừng trước T08 | Phạm vi phiên 15/12/2026 |
+| D16 | Yêu cầu tiếp tục ba stage từ trạng thái hiện tại: 04, 06, 07 (T08–T12); kiểm tra và bàn giao cuối | Phạm vi phiên tiếp tục 15/12/2026 |
+| D17 | C01/C04/C07/C08 dùng bảng bằng chứng; C02 tách mẫu; C03 chung thang; C05 giữ khoảng thiếu | T08–T12 |
+| D18 | Tổng lưu lượng chỉ công bố khi đủ ngày, giữ observed_total; TVL đúng mốc; dự án 2022 YTD cộng hai nhóm cùng báo cáo có đánh dấu | T09–T12 |
 
 ## Nhật ký bàn giao
 
@@ -84,3 +87,16 @@ Quy cách ở [mẫu bàn giao](handoffs/README.md); không ghi dữ liệu dự
 - [T06](handoffs/T06-20261215-072736.md): hoàn thành checkpoint trong phạm vi ba stage 05, 02, 03.
 - [T07](handoffs/T07-20261215-073355.md): hoàn thành checkpoint trong phạm vi ba stage 05, 02, 03.
 
+
+
+- [T08 — Thiết kế C01–C08](handoffs/T08-20261215-081004.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+
+- [T09 — Bảy bảng phân tích và đối soát](handoffs/T09-20261215-081257.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+
+- [T10 — Tám hình/bảng PNG đã rà trực quan](handoffs/T10-20261215-081704.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+
+- [T11 — Notebook đã thực thi và báo cáo tiếng Việt](handoffs/T11-20261215-082304.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+
+- [T11 — Đính chính hash báo cáo theo byte thực](handoffs/T11-20261215-082558.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
+
+- [T12 — Kiểm tra tái tạo cuối — hoàn thành bảy stage](handoffs/T12-20261215-082814.md): hoàn thành; chi tiết kiểm tra và giới hạn trong log.
