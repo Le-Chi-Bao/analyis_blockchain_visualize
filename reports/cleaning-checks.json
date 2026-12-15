@@ -1,0 +1,118 @@
+{
+  "checked_at": "2026-12-15T07:32:41.984500+00:00",
+  "raw_files_verified": 41,
+  "input_stats": [
+    {
+      "table": "coinmetrics_btc",
+      "raw_rows": 6351,
+      "period_rows": 1826,
+      "identical_duplicates_removed": 0,
+      "output_rows": 7304
+    },
+    {
+      "table": "coinmetrics_eth",
+      "raw_rows": 3952,
+      "period_rows": 1826,
+      "identical_duplicates_removed": 0,
+      "output_rows": 7304
+    },
+    {
+      "table": "tvl_Ethereum",
+      "raw_rows": 3367,
+      "period_rows": 1826,
+      "identical_duplicates_removed": 0,
+      "output_rows": 1826
+    },
+    {
+      "table": "tvl_BSC",
+      "raw_rows": 2238,
+      "period_rows": 1826,
+      "identical_duplicates_removed": 0,
+      "output_rows": 1826
+    },
+    {
+      "table": "tvl_Solana",
+      "raw_rows": 2100,
+      "period_rows": 1751,
+      "identical_duplicates_removed": 0,
+      "output_rows": 1826
+    },
+    {
+      "table": "tvl_Polygon",
+      "raw_rows": 2260,
+      "period_rows": 1826,
+      "identical_duplicates_removed": 0,
+      "output_rows": 1826
+    },
+    {
+      "table": "project_extract",
+      "raw_rows": 11,
+      "period_rows": 11,
+      "identical_duplicates_removed": 0,
+      "output_rows": 11
+    },
+    {
+      "table": "adoption_extract",
+      "raw_rows": 4,
+      "period_rows": 4,
+      "identical_duplicates_removed": 0,
+      "output_rows": 19
+    },
+    {
+      "table": "smart_contract_extract",
+      "raw_rows": 4,
+      "period_rows": 4,
+      "identical_duplicates_removed": 0,
+      "output_rows": 4
+    }
+  ],
+  "outputs": {
+    "network-daily": {
+      "rows": 14608,
+      "missing": 3652,
+      "not_comparable": 0,
+      "duplicate_keys": 0
+    },
+    "tvl-daily": {
+      "rows": 7304,
+      "missing": 75,
+      "not_comparable": 0,
+      "duplicate_keys": 0
+    },
+    "project-observations": {
+      "rows": 11,
+      "missing": 1,
+      "not_comparable": 1,
+      "duplicate_keys": 0
+    },
+    "adoption-evidence": {
+      "rows": 19,
+      "missing": 15,
+      "not_comparable": 4,
+      "duplicate_keys": 0
+    },
+    "smart-contract-cases": {
+      "rows": 4,
+      "missing": 0,
+      "not_comparable": 0,
+      "duplicate_keys": 0
+    }
+  },
+  "invalid_numeric": 0,
+  "conflicting_keys": 0,
+  "corrected_values": 0,
+  "dropped_anomalies": 0,
+  "anomaly_flags": 6,
+  "input_selection": {
+    "coinmetrics_btc": "coinmetrics_btc_20261215T071609799988Z",
+    "coinmetrics_eth": "coinmetrics_eth_20261215T071611946324Z",
+    "tvl_Ethereum": "tvl_Ethereum_20261215T071916978661Z",
+    "tvl_BSC": "tvl_BSC_20261215T071917497783Z",
+    "tvl_Solana": "tvl_Solana_20261215T071917983925Z",
+    "tvl_Polygon": "tvl_Polygon_20261215T071918475724Z",
+    "project_extract": "project_extract_20261215T072119434565Z",
+    "adoption_extract": "adoption_extract_20261215T073057337707Z",
+    "smart_contract_extract": "smart_contract_extract_20261215T073057627831Z",
+    "survey_screening": "survey_screening_20261215T073057189219Z"
+  }
+}

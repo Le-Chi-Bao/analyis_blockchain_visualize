@@ -1,0 +1,12 @@
+{
+  "coinmetrics_btc": "coinmetrics_btc_20261215T071609799988Z",
+  "coinmetrics_eth": "coinmetrics_eth_20261215T071611946324Z",
+  "tvl_Ethereum": "tvl_Ethereum_20261215T071916978661Z",
+  "tvl_BSC": "tvl_BSC_20261215T071917497783Z",
+  "tvl_Solana": "tvl_Solana_20261215T071917983925Z",
+  "tvl_Polygon": "tvl_Polygon_20261215T071918475724Z",
+  "project_extract": "project_extract_20261215T072119434565Z",
+  "adoption_extract": "adoption_extract_20261215T073057337707Z",
+  "smart_contract_extract": "smart_contract_extract_20261215T073057627831Z",
+  "survey_screening": "survey_screening_20261215T073057189219Z"
+}

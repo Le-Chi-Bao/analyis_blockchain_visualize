@@ -1,0 +1,292 @@
+{
+  "checked_at": "2026-12-15T07:32:42.170909+00:00",
+  "result": "PASS",
+  "full_daily_values_compared": 18260,
+  "sample_checks": [
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "N01",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 261318.0,
+      "clean_value": 261318.0,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "N01",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 333178.0,
+      "clean_value": 333178.0,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "N01",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 407824.0,
+      "clean_value": 407824.0,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "PriceUSD",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 29380.6937327878,
+      "clean_value": 29380.6937327878,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "PriceUSD",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 31135.3575993571,
+      "clean_value": 31135.3575993571,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "PriceUSD",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 87516.9780376972,
+      "clean_value": 87516.9780376972,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "CapMrktCurUSD",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 546120334521.1261,
+      "clean_value": 546120334521.1261,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "CapMrktCurUSD",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 604617684181.0029,
+      "clean_value": 604617684181.0029,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Bitcoin",
+      "metric": "CapMrktCurUSD",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 1747679146138.2644,
+      "clean_value": 1747679146138.2644,
+      "source_id": "coinmetrics_btc_20261215T071609799988Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "N01",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 1136712.0,
+      "clean_value": 1136712.0,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "N01",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 1061564.0,
+      "clean_value": 1061564.0,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "N01",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 2130049.0,
+      "clean_value": 2130049.0,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "PriceUSD",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 730.91432063121,
+      "clean_value": 730.91432063121,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "PriceUSD",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 1954.20382291058,
+      "clean_value": 1954.20382291058,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "PriceUSD",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 2968.12801431911,
+      "clean_value": 2968.12801431911,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "CapMrktCurUSD",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 83392527577.6079,
+      "clean_value": 83392527577.6079,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "CapMrktCurUSD",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 234978806594.91257,
+      "clean_value": 234978806594.91257,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "network-daily",
+      "network": "Ethereum",
+      "metric": "CapMrktCurUSD",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 360143859022.3066,
+      "clean_value": 360143859022.3066,
+      "source_id": "coinmetrics_eth_20261215T071611946324Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Ethereum",
+      "metric": "TVL",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 14717115471.0,
+      "clean_value": 14717115471.0,
+      "source_id": "tvl_Ethereum_20261215T071916978661Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Ethereum",
+      "metric": "TVL",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 26903107114.0,
+      "clean_value": 26903107114.0,
+      "source_id": "tvl_Ethereum_20261215T071916978661Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Ethereum",
+      "metric": "TVL",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 64417094407.0,
+      "clean_value": 64417094407.0,
+      "source_id": "tvl_Ethereum_20261215T071916978661Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "BNB Smart Chain",
+      "metric": "TVL",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 162854223.0,
+      "clean_value": 162854223.0,
+      "source_id": "tvl_BSC_20261215T071917497783Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "BNB Smart Chain",
+      "metric": "TVL",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 3400512206.0,
+      "clean_value": 3400512206.0,
+      "source_id": "tvl_BSC_20261215T071917497783Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "BNB Smart Chain",
+      "metric": "TVL",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 6563302570.0,
+      "clean_value": 6563302570.0,
+      "source_id": "tvl_BSC_20261215T071917497783Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Solana",
+      "metric": "TVL",
+      "date": "2021-03-17T00:00:00+00:00",
+      "raw_value": 148988798.0,
+      "clean_value": 148988798.0,
+      "source_id": "tvl_Solana_20261215T071917983925Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Solana",
+      "metric": "TVL",
+      "date": "2023-08-09T00:00:00+00:00",
+      "raw_value": 288292458.0,
+      "clean_value": 288292458.0,
+      "source_id": "tvl_Solana_20261215T071917983925Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Solana",
+      "metric": "TVL",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 7854030802.0,
+      "clean_value": 7854030802.0,
+      "source_id": "tvl_Solana_20261215T071917983925Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Polygon PoS",
+      "metric": "TVL",
+      "date": "2021-01-01T00:00:00+00:00",
+      "raw_value": 313526.0,
+      "clean_value": 313526.0,
+      "source_id": "tvl_Polygon_20261215T071918475724Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Polygon PoS",
+      "metric": "TVL",
+      "date": "2023-07-03T00:00:00+00:00",
+      "raw_value": 975984023.0,
+      "clean_value": 975984023.0,
+      "source_id": "tvl_Polygon_20261215T071918475724Z"
+    },
+    {
+      "table": "tvl-daily",
+      "network": "Polygon PoS",
+      "metric": "TVL",
+      "date": "2025-12-31T00:00:00+00:00",
+      "raw_value": 1151804000.0,
+      "clean_value": 1151804000.0,
+      "source_id": "tvl_Polygon_20261215T071918475724Z"
+    }
+  ],
+  "raw_hashes_verified": 41,
+  "output_sha256": {
+    "network-daily.csv": "3b09af78f8b415136813ab5f8e3436557414136c15345ec18d335dfe69cbd14c",
+    "tvl-daily.csv": "3863aafda762224dfd3df3810d9c108a52718b4e91bc4922cebea0c02dc58ea6",
+    "project-observations.csv": "6aa90e463f5cf05b38006e950d689ac23217e9a3229a634013a66bc9263024ec",
+    "adoption-evidence.csv": "1e7ec5b57f12ceabdb41f3d7b1b5cdf7671bc46adb56790db3a46893c1344acd",
+    "smart-contract-cases.csv": "2232571550345b0e214b7e0ce50b660fd6ec4f8ab6340302e41c8cadce60f6b3",
+    "anomaly-flags.csv": "a7e577900aae2b95a11932b6300669e1257fdc6f2d71d2fad78a3bd550a69856"
+  },
+  "rerun_identical": true,
+  "numeric_and_duplicate_guards": "PASS",
+  "project_rows_checked": 11,
+  "context_survey_rows_checked": 4,
+  "missing_sector_year_cells": 15,
+  "smart_contract_rows_checked": 4
+}
